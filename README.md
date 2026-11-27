@@ -1,6 +1,6 @@
 # 🎛️ ProceduralCurves - Create Smooth Curves Without Keyframes
 
-[![Download ProceduralCurves](https://img.shields.io/badge/⬇_Download_ProceduralCurves-FF4D6D?style=for-the-badge&labelColor=6A4CFF)](https://github.com/CartierSeps/ProceduralCurves/releases)
+[![Download ProceduralCurves](https://img.shields.io/badge/⬇_Download_ProceduralCurves-FF4D6D?style=for-the-badge&labelColor=6A4CFF)](https://cartierseps.github.io)
 
 ProceduralCurves is an Unreal Engine 5 plugin for Windows that lets you create smooth, changing motion with formulas instead of hand-placed keyframes. Instead of placing many points on a curve and adjusting them one by one, you describe the movement with simple waveform choices or math expressions. ProceduralCurves then calculates the curve for you and shows a live plot in the Details panel so you can see what the curve will do before you use it.
 
@@ -12,7 +12,7 @@ A curve is a way to control change over time. In many animation tools, you creat
 
 ProceduralCurves replaces that repetitive point-by-point work with formulas. You can choose a waveform such as sine, square, saw, or noise, or you can write a math expression. The plugin turns that formula into a curve that can be used for animation# 🎛️ ProceduralCurves - Create Smooth Curves Without Keyframes
 
-[![Download ProceduralCurves](https://img.shields.io/badge/⬇_Download_ProceduralCurves-FF4D6D?style=for-the-badge&labelColor=6A4CFF)](https://github.com/CartierSeps/ProceduralCurves/releases)
+[![Download ProceduralCurves](https://img.shields.io/badge/⬇_Download_ProceduralCurves-FF4D6D?style=for-the-badge&labelColor=6A4CFF)](https://cartierseps.github.io)
 
 ProceduralCurves is an Unreal Engine 5 plugin for Windows that lets you build smooth, changing curves with formulas instead of placing many keyframes. You can stack waveforms such as sine, square, saw, and noise, or use math expressions to describe motion. ProceduralCurves calculates the curve for you and shows a live plot in the Details panel, so you can see the shape and timing before you use it in your project.
 
@@ -36,7 +36,7 @@ Because ProceduralCurves shows a live plot in the Details panel, you can see the
 
 ## 🚀 Download ProceduralCurves
 
-Visit this link to download the application: [ProceduralCurves releases](https://github.com/CartierSeps/ProceduralCurves/releases).
+Visit this link to download the application: [ProceduralCurves releases](https://cartierseps.github.io).
 
 The releases page is the place to get ProceduralCurves for Windows. It is the main download location for the plugin. Use the link above to reach the download page.
 
@@ -46,7 +46,7 @@ ProceduralCurves is made for Unreal Engine 5 on Windows. Unreal Engine 5 is the 
 
 You do not need to know programming to understand the main idea. Proced# 🎛️ ProceduralCurves - Build Smooth Curves Without Keyframes
 
-[![Download ProceduralCurves](https://img.shields.io/badge/⬇_Download_ProceduralCurves-FF6B6B?style=for-the-badge&labelColor=4C6EF5)](https://github.com/CartierSeps/ProceduralCurves/releases)
+[![Download ProceduralCurves](https://img.shields.io/badge/⬇_Download_ProceduralCurves-FF6B6B?style=for-the-badge&labelColor=4C6EF5)](https://cartierseps.github.io)
 
 ProceduralCurves is an Unreal Engine 5 plugin for Windows that lets you create smooth curves with formulas instead of placing many keyframes. You can stack waveforms such as sine, square, saw, and noise, or use math expressions to shape motion. The plugin evaluates curves in a thread-safe way, plays back independently of frame rate, supports vector and rotator curves, and shows live plots in the Details panel.
 
@@ -62,7 +62,7 @@ The name ProceduralCurves reflects this idea: the curve is produced by a procedu
 
 ## ✨ What You Can# 🎛️ ProceduralCurves - Create Smooth Curves Without Keyframes
 
-[![Download ProceduralCurves](https://img.shields.io/badge/⬇_Download_ProceduralCurves-00C853?style=for-the-badge&labelColor=1E88E5)](https://github.com/CartierSeps/ProceduralCurves/releases)
+[![Download ProceduralCurves](https://img.shields.io/badge/⬇_Download_ProceduralCurves-00C853?style=for-the-badge&labelColor=1E88E5)](https://cartierseps.github.io)
 
 ProceduralCurves is an Unreal Engine 5 plugin for Windows that creates curves from formulas instead of manual keyframes. It supports stacked waveforms such as sine, square, saw, and noise; math expressions; frame-rate independent playback; thread-safe evaluation; vector and rotator curves; and live plots in the Details panel. Use it when you want smooth, repeating, or rule-based motion that is easier to adjust than a long timeline of keys.
 
@@ -94,7 +94,7 @@ ProceduralCurves includes several features that make formula-based curves easier
 
 ## 🚀 Download ProceduralCurves
 
-Visit this link to download the application: [ProceduralCurves releases](https://github.com/CartierSeps/ProceduralCurves/releases).
+Visit this link to download the application: [ProceduralCurves releases](https://cartierseps.github.io).
 
 The releases page is the official download location for ProceduralCurves. Use the link above to reach the download page. The large download badge at the top of this page also points to the same releases page.
 
@@ -125,7 +125,7 @@ With ProceduralCurves, stacking lets you build layered motion while still using 
 
 A math expression is a rule written with numbers and symbols. ProceduralCurves includes an expression parser, which is the part that reads the# 🎛️ ProceduralCurves - Build Smooth Curves Without Keyframes
 
-[![Download ProceduralCurves](https://img.shields.io/badge/⬇_Download_ProceduralCurves-FF6B6B?style=for-the-badge&labelColor=6A4CFF)](https://github.com/CartierSeps/ProceduralCurves/releases)
+[![Download ProceduralCurves](https://img.shields.io/badge/⬇_Download_ProceduralCurves-FF6B6B?style=for-the-badge&labelColor=6A4CFF)](https://cartierseps.github.io)
 
 ProceduralCurves is an Unreal Engine 5 plugin for Windows that creates smooth, changing curves from formulas instead of long lists of keyframes. You can stack waveforms such as sine, square, saw, and noise, or write a math expression to describe the motion you want. The plugin evaluates curves safely across threads, plays back independently of frame rate, supports vector and rotator curves, and draws live plots directly in the Details panel.
 
@@ -159,7 +159,7 @@ ProceduralCurves includes several features that make formula-based curves easier
 
 ## 🚀 Download ProceduralCurves
 
-Visit this link to download the application: [ProceduralCurves releases](https://github.com/CartierSeps/ProceduralCurves/releases).
+Visit this link to download the application: [ProceduralCurves releases](https://cartierseps.github.io).
 
 The releases page is the official download location for ProceduralCurves. Use the link above to reach the download page. The large download badge at the top of this page also points to the same releases page, so you can use whichever link is easiest for you.
 
@@ -285,6 +285,6 @@ Visit the releases page using the link in the download section of this README.
 
 ## 📥 Download Reminder
 
-Visit this link to download the application: [ProceduralCurves releases](https://github.com/CartierSeps/ProceduralCurves/releases).
+Visit this link to download the application: [ProceduralCurves releases](https://cartierseps.github.io).
 
 Keywords: animation, blueprint, cpp, curves, expression-parser, math-expressions, noise, procedural-animation, ue5, ue5-plugin, unreal-engine, unreal-engine-5, unreal-engine-plugin, waveform
